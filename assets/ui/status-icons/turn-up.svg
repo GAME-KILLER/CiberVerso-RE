@@ -11,10 +11,8 @@
 </defs>
 
 <g filter="url(#glow)">
-<!-- T de turno com seta de subida na lateral inferior (efeito imediato) -->
-<path style="fill:none; stroke:#2fe673; stroke-width:160; stroke-linecap:round; stroke-linejoin:round;" d="M150 230 L800 230"/>
-<path style="fill:none; stroke:#2fe673; stroke-width:160; stroke-linecap:round; stroke-linejoin:round;" d="M475 230 L475 990"/>
-<path style="fill:none; stroke:#2fe673; stroke-width:110; stroke-linecap:round; stroke-linejoin:round;" d="M985 990 L985 600"/>
-<path style="fill:none; stroke:#2fe673; stroke-width:110; stroke-linecap:round; stroke-linejoin:round;" d="M855 730 L985 600 L1115 730"/>
+<!-- T de turno em outline com seta de subida na lateral inferior (efeito imediato) -->
+<path style="fill:none; stroke:#2fe673; stroke-width:32; stroke-linecap:round; stroke-linejoin:round;" d="M150 150 L800 150 L800 310 L555 310 L555 990 L395 990 L395 310 L150 310 Z"/>
+<path style="fill:none; stroke:#2fe673; stroke-width:32; stroke-linecap:round; stroke-linejoin:round;" d="M985 600 L1115 730 L1030 730 L1030 990 L940 990 L940 730 L855 730 Z"/>
 </g>
 </svg>
