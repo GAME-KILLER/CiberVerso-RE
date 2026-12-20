@@ -1,6 +1,6 @@
 {
   "version": "1.7.0",
-  "generatedAt": "2026-12-20T22:02:16.527Z",
+  "generatedAt": "2026-12-20T22:24:11.616Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -619,13 +619,13 @@
     },
     {
       "path": "ui/status-icons/turn-down.svg",
-      "sha256": "6f2af162f599b44f503d232d7097ac10b236a73020589bdd99b4f554223fe2fd",
-      "size": 985
+      "sha256": "b9def855fed82f224df237c1ab433c5d24dd8e4495fe62cb7828c009b0f4fe00",
+      "size": 834
     },
     {
       "path": "ui/status-icons/turn-up.svg",
-      "sha256": "cd4772a0f8897300266fbfc2754c4190bde215082abccea4fcd2100810a4f7f3",
-      "size": 986
+      "sha256": "5c330a601bc37de01d9f6f992c9d614088e284e7c6833dca5c10ebfc3f569e31",
+      "size": 835
     },
     {
       "path": "ui/status-icons/void.svg",
