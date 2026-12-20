@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "1.7.0",
+      "date": "2026-12-20",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Multiplayer Local: dois jogadores no mesmo aparelho pelo campo de comando do chat dentro do jogo, sem depender de live no YouTube"
+        },
+        {
+          "type": "new",
+          "text": "Aba Live virou Multiplayer: switch Ativar Multiplayer e blocos exclusivos Multiplayer Local e YouTube, com imagem de fundo, borda animada e bolinha verde no modo ativo"
+        },
+        {
+          "type": "new",
+          "text": "Campo de comando no chat do jogo nos dois modos, com histórico nas setas e seletor P1/P2 que acompanha o turno"
+        },
+        {
+          "type": "new",
+          "text": "Esperando Oponente: o lobby só abre quando o segundo jogador entra; avanço por classe + suporte dos dois, por comando ou clique"
+        },
+        {
+          "type": "improved",
+          "text": "Multiplayer sempre inicia desativado e sem modo escolhido: ativar e escolher o modo é manual a cada abertura"
+        },
+        {
+          "type": "improved",
+          "text": "Clicar no bloco ativa/desativa o modo, sem botão separado; no YouTube isso conecta e desconecta da live"
+        },
+        {
+          "type": "improved",
+          "text": "Com o multiplayer ativo, todas as opções ficam visíveis em qualquer modo"
+        },
+        {
+          "type": "improved",
+          "text": "Troca manual P1/P2 livre, sem quebrar a troca automática de turno"
+        },
+        {
+          "type": "improved",
+          "text": "Prefixo de comando alterado vale sem reiniciar o jogo"
+        },
+        {
+          "type": "fixed",
+          "text": "Lobby não avança mais só por comando: classe/suporte por clique também contam, em qualquer ordem"
+        },
+        {
+          "type": "fixed",
+          "text": "Atalho do menu de pausa agora diz Multiplayer"
+        },
+        {
+          "type": "removed",
+          "text": "Card de estado da live com imagem, redundante com o bloco YouTube"
+        }
+      ]
+    },
+    {
       "version": "1.6.3-rc",
       "date": "2026-11-18",
       "changes": [
