@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1220" viewBox="0 0 1220 1220">
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="10" result="blur"/>
+<feMerge>
+<feMergeNode in="blur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
+
+<g filter="url(#glow)">
+<!-- T de turno com seta de queda na lateral inferior (efeito imediato) -->
+<path style="fill:none; stroke:#ff3355; stroke-width:160; stroke-linecap:round; stroke-linejoin:round;" d="M150 230 L800 230"/>
+<path style="fill:none; stroke:#ff3355; stroke-width:160; stroke-linecap:round; stroke-linejoin:round;" d="M475 230 L475 990"/>
+<path style="fill:none; stroke:#ff3355; stroke-width:110; stroke-linecap:round; stroke-linejoin:round;" d="M985 600 L985 990"/>
+<path style="fill:none; stroke:#ff3355; stroke-width:110; stroke-linecap:round; stroke-linejoin:round;" d="M855 860 L985 990 L1115 860"/>
+</g>
+</svg>
