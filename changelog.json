@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "1.7.1",
+      "date": "2026-12-22",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Cursores do Multiplayer Online: versões do cursor personalizado com a borda só ciano (Jogador 1) e só roxo (Jogador 2) para a seta do outro jogador"
+        },
+        {
+          "type": "new",
+          "text": "Frentes das cartas do pré-jogo (certa e errada)"
+        },
+        {
+          "type": "new",
+          "text": "Ícones Subir turno e Descer turno em outline"
+        }
+      ]
+    },
+    {
       "version": "1.7.0",
       "date": "2026-12-20",
       "changes": [
