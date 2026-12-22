@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "version": "1.7.4",
+      "date": "2026-12-22",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Multiplayer Online: crie sua conta com nickname único e senha, crie uma sala e convide pelo código de 6 dígitos"
+        },
+        {
+          "type": "new",
+          "text": "Transmissão da partida do host em 1080p/60fps: o convidado joga na mesma tela do host, com cliques e atalhos no seu turno"
+        },
+        {
+          "type": "new",
+          "text": "Chat e voz entre os dois jogadores durante a partida online"
+        },
+        {
+          "type": "new",
+          "text": "Tabela de confrontos com o placar dos duelos online"
+        },
+        {
+          "type": "improved",
+          "text": "Textos do online mais legíveis e indicativo Conectando ao servidor ao ativar o online"
+        }
+      ]
+    },
+    {
       "version": "1.7.1",
       "date": "2026-12-22",
       "changes": [
