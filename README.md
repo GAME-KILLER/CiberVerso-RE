@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ui/menu-icons/banner_main_menu.webp" alt="Logo do CiberVerso" width="720">
+<video src="assets/ui/ciberverso/menu-background.webm" autoplay loop muted playsinline width="720"></video>
 
 # CiberVerso
 
