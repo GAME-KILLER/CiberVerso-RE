@@ -503,11 +503,6 @@
       "size": 242340
     },
     {
-      "path": "ui/placeholders/default_menu_bg.png",
-      "sha256": "50740e26a499afbee36057c121469838eac7309f02e2a7b4852d9d24e6ed89ae",
-      "size": 18912767
-    },
-    {
       "path": "ui/placeholders/default_none.png",
       "sha256": "b70cacc9ce3411113b3943f919683d95eb71c051c6f970bc7380639fbc983f1d",
       "size": 165
