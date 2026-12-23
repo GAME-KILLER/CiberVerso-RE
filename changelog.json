@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "1.7.7",
+      "date": "2026-12-22",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Chat de voz online corrigido: a voz do outro jogador agora é ouvida mesmo ligando o microfone depois de já conectado à sala"
+        },
+        {
+          "type": "fixed",
+          "text": "Reprodução da voz mais robusta: se a reprodução for bloqueada ou o contexto de áudio estiver suspenso, o jogo tenta retomar sozinho em vez de ficar mudo"
+        }
+      ]
+    },
+    {
       "version": "1.7.6",
       "date": "2026-12-22",
       "changes": [
