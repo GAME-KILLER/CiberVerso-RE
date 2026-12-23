@@ -1,6 +1,6 @@
 {
-  "version": "1.7.7",
-  "generatedAt": "2026-12-23T00:16:12.547Z",
+  "version": "2.0.0",
+  "generatedAt": "2026-12-23T22:08:50.447Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -486,11 +486,6 @@
       "path": "ui/placeholders/default_add.png",
       "sha256": "45dde0736b561dc87ef5ae2920ad800c53817e9cb5271f9820a34940f7ec19b0",
       "size": 11102
-    },
-    {
-      "path": "ui/placeholders/default_banner.webp",
-      "sha256": "d2c36619a679fe79187c279cad1df35c7619435a56987dae8468e8918c0f0857",
-      "size": 2155228
     },
     {
       "path": "ui/placeholders/default_card.webm",
