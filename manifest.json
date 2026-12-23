@@ -153,6 +153,11 @@
       "size": 371884
     },
     {
+      "path": "ui/ciberverso/menu-background.webp",
+      "sha256": "f5544c09930166af27914e723bb881ebb50d37a5cf8a87960f46e8a36753fbe1",
+      "size": 98710
+    },
+    {
       "path": "ui/creators/bozinho.webp",
       "sha256": "32c17455aa0b8fa7e8e4f5f98d933300c17e784a01b247026af0d9291082aff0",
       "size": 25788
@@ -181,11 +186,6 @@
       "path": "ui/cursors/player2.svg",
       "sha256": "afc3075ec7e79548d8ffffa7c5a9085e6ece3d2ace5a3dc374253e01e2a4a53d",
       "size": 1531
-    },
-    {
-      "path": "ui/loading-screen/loading-1.webp",
-      "sha256": "1d8155df65489e307c2cc71271f71cb728138c9a117a96d9d4f4a082527ac1b1",
-      "size": 1605680
     },
     {
       "path": "ui/loading-screen/loading-bg.webm",
