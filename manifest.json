@@ -199,8 +199,8 @@
     },
     {
       "path": "ui/menu-icons/banner_cards.webp",
-      "sha256": "3900fbde32807473270163b5b3bce1a30cafa8abff7b4052951066cc2920279d",
-      "size": 204352
+      "sha256": "37acf78a07383f13ab9bc7af747eed5c6c851479d96f48c864bf7dfef15e6da9",
+      "size": 77668
     },
     {
       "path": "ui/menu-icons/banner_characters.webp",
@@ -209,18 +209,18 @@
     },
     {
       "path": "ui/menu-icons/banner_config.webp",
-      "sha256": "c5162383d3a128d9ec8050a6b4972561c99a4bb1843d176e0458b5d08ab87fa1",
-      "size": 165160
+      "sha256": "9869a307b160b43eac6d0d2f2ec085becf839b58a1b05326c464f8affc815a0d",
+      "size": 57248
     },
     {
       "path": "ui/menu-icons/banner_debug.webp",
-      "sha256": "5b6e0b653a3dd93cdfdd8aae044aa72c4352df317a6bdcbe2ca9f4514005d38c",
-      "size": 270288
+      "sha256": "da57575c7f80e4092eff8564b7e7d92f4e126365ca6d5b378c63a9cd792947aa",
+      "size": 53698
     },
     {
       "path": "ui/menu-icons/banner_general.webp",
-      "sha256": "5ad7d6b1f445a1ac5df1ea8895876db1b8cdd3d3eeaa69045d6b63541d3a7de8",
-      "size": 276400
+      "sha256": "e1dc0fa437cd71a1db733ca45bdb14a88695ec9bb84f43ec7ee0bf5b35f2d038",
+      "size": 51152
     },
     {
       "path": "ui/menu-icons/banner_live.webp",
@@ -229,8 +229,8 @@
     },
     {
       "path": "ui/menu-icons/banner_status.webp",
-      "sha256": "1cdc00a38256869adef74225686322172f44507d995b1d50d4e33a10615808d9",
-      "size": 270110
+      "sha256": "eb960244ad6145e3ccae4b9af3606fa30ab62f764cf1ef5166b3844cb805c567",
+      "size": 45276
     },
     {
       "path": "ui/menu-icons/claude_ai_logo.webp",
