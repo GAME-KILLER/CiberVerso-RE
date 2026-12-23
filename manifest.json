@@ -223,6 +223,11 @@
       "size": 51152
     },
     {
+      "path": "ui/menu-icons/banner_main_menu.webp",
+      "sha256": "3e8255268de1ae262409d32ab1fa84444ce6916db2abf5551fedc50cf9c24394",
+      "size": 50584
+    },
+    {
       "path": "ui/menu-icons/banner_multiplayer.webp",
       "sha256": "c83b3b6e59a23fe7eb29c87c02c40d1f9ecba1cf5d6519c00781bd2f2721923a",
       "size": 54064
