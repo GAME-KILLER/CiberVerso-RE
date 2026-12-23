@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-23T22:08:50.447Z",
+  "generatedAt": "2026-12-23T22:11:56.481Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -519,13 +519,13 @@
     },
     {
       "path": "ui/pregame/card-front-correct.webp",
-      "sha256": "a633e0018f908b75f6cf1deff862de160fde1bc7f6781685e131ddbbb36ccff9",
-      "size": 68742
+      "sha256": "f6907899936defe75788a12aae1f94e028798fe9afe0fbca8698a33fb60fe4dc",
+      "size": 47498
     },
     {
       "path": "ui/pregame/card-front-wrong.webp",
-      "sha256": "41a29aba7042aaae6981da3b9d2752d7420ce99541c574ac5ebe697d883fd3a0",
-      "size": 81294
+      "sha256": "3838a62a8e5da674468a98907922ce06c061a705df173e87cf657b91b1743da0",
+      "size": 53144
     },
     {
       "path": "ui/sounds/gameplay/clique.mp3",

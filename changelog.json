@@ -25,6 +25,10 @@
           "text": "Banners novos nas abas e blocos do menu, incluindo Multiplayer e Menu Principal"
         },
         {
+          "type": "improved",
+          "text": "Frentes novas das cartas do minigame pré-jogo (certa e errada) na identidade prata e violeta; o verso continua o do jogo"
+        },
+        {
           "type": "new",
           "text": "Pasta personalizada no Android: escolha onde ficam os dados do jogo, com migração conferida, retomável e sem perda"
         },
