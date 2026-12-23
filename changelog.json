@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.0.0",
+      "date": "2026-12-23",
+      "changes": [
+        {
+          "type": "new",
+          "text": "CiberVerso 2.0 agora também no Android: APK oficial assinado na mesma release do Windows, com atualização dentro do próprio app"
+        },
+        {
+          "type": "new",
+          "text": "Android completo: host e convidado do multiplayer online no celular, tela cheia imersiva e gestos adaptados (toque duplo como clique direito, arrastar nas cartas, Voltar dentro do jogo)"
+        },
+        {
+          "type": "new",
+          "text": "Identidade visual nova prata e violeta: logo novo nos ícones e no splash, interface em branco/prata e fundos neutralizados"
+        },
+        {
+          "type": "new",
+          "text": "Loading novo com vídeo e som; ao terminar, o fundo continua animado em loop, e o menu ganhou fundo animado em loop"
+        },
+        {
+          "type": "new",
+          "text": "Banners novos nas abas e blocos do menu, incluindo Multiplayer e Menu Principal"
+        },
+        {
+          "type": "new",
+          "text": "Pasta personalizada no Android: escolha onde ficam os dados do jogo, com migração conferida, retomável e sem perda"
+        },
+        {
+          "type": "new",
+          "text": "Aba Armazenamento no Windows e no Android: uso de espaço por jogo, com backup e importação"
+        },
+        {
+          "type": "improved",
+          "text": "Ciberverso Network: login já na tela de carregamento, presença e lista de jogadores online e offline; o bloco do pause agora diz Multiplayer"
+        },
+        {
+          "type": "improved",
+          "text": "Abertura mais rápida: validação dos assets por metadado, com contador na tela de carregamento"
+        },
+        {
+          "type": "fixed",
+          "text": "Importação de pack grande no Android em streaming, com progresso e erro visível em vez de cancelamento silencioso"
+        },
+        {
+          "type": "fixed",
+          "text": "Troca de pasta no Android concluída não mostra mais Retomar/Cancelar"
+        }
+      ]
+    },
+    {
       "version": "1.7.7",
       "date": "2026-12-22",
       "changes": [
