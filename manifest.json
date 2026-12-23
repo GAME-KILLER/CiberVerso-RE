@@ -248,11 +248,6 @@
       "size": 1131
     },
     {
-      "path": "ui/menu-icons/github.svg",
-      "sha256": "82cec2f1692229f8e6170f8903a7812c28abfff93d4a0331f7c8aa55b7a24751",
-      "size": 817
-    },
-    {
       "path": "ui/menu-icons/google_gemini_logo.webp",
       "sha256": "aed60e1b2c16bf2d35b5c2060d15f871b43878e05a664b178ae055b78a1f0b5f",
       "size": 49478
@@ -268,29 +263,9 @@
       "size": 252
     },
     {
-      "path": "ui/menu-icons/icon_cards.svg",
-      "sha256": "54b4c2323030759b316b897b5ea7091c501216f073a9560a8a70003b5df03044",
-      "size": 322
-    },
-    {
-      "path": "ui/menu-icons/icon_change_game.png",
-      "sha256": "f06a2b4007f395a023d13610e0f6dc38171695c30de50963c00d50d8cd7c353d",
-      "size": 2433
-    },
-    {
-      "path": "ui/menu-icons/icon_changelog.svg",
-      "sha256": "a6fa0b376b5e6beb508f73784a4e87559be621cf26fcf1874cbe1ca1c1735c3c",
-      "size": 397
-    },
-    {
       "path": "ui/menu-icons/icon_chat.svg",
       "sha256": "f7ee55f1b4d37dfc1d473d29ad9d2f64c9330867b441fa89b2be08a77b207cb4",
       "size": 256
-    },
-    {
-      "path": "ui/menu-icons/icon_classes.svg",
-      "sha256": "b629eb2fed7b394a29a94ac5f40bd5343f4861118227e67bcbedb9a67d5df503",
-      "size": 241
     },
     {
       "path": "ui/menu-icons/icon_commands.svg",
@@ -298,29 +273,14 @@
       "size": 257
     },
     {
-      "path": "ui/menu-icons/icon_config.svg",
-      "sha256": "a7488c381ea80e01b377d673aa0a105e14a61d98b017b5fc302ef50098602c36",
-      "size": 840
-    },
-    {
       "path": "ui/menu-icons/icon_creators.svg",
       "sha256": "460df9f7b0f32f157b826344486ebb4314cd37444f8bed2a70156f41519ce2e0",
       "size": 340
     },
     {
-      "path": "ui/menu-icons/icon_debug.svg",
-      "sha256": "9d240c4d331337dc945b339ec56dbde7079ac4b49388a88ba630ab73509eb8f0",
-      "size": 325
-    },
-    {
       "path": "ui/menu-icons/icon_effects.svg",
       "sha256": "d548c8977d49b68f31a07fa4c2ae578b4067f16dfd4e497867e2e853485e6ba0",
       "size": 241
-    },
-    {
-      "path": "ui/menu-icons/icon_exit.svg",
-      "sha256": "1a2c5ab7e2ae83179bc41d951e913569c9854b4a38677e53c1a4ab3604b2c938",
-      "size": 309
     },
     {
       "path": "ui/menu-icons/icon_gameplay.svg",
@@ -483,11 +443,6 @@
       "size": 73828
     },
     {
-      "path": "ui/placeholders/default_add.png",
-      "sha256": "45dde0736b561dc87ef5ae2920ad800c53817e9cb5271f9820a34940f7ec19b0",
-      "size": 11102
-    },
-    {
       "path": "ui/placeholders/default_card.webm",
       "sha256": "1556b4ba594dfd5287e7d799d65e33aa27d0e1cc17d8fd4b8cb11ddf5a63f704",
       "size": 4640931
@@ -523,11 +478,6 @@
       "size": 75030
     },
     {
-      "path": "ui/sounds/gameplay/clique.mp3",
-      "sha256": "ad9db9273d04bcbcf6359b31b84c3dd4915d18ca63678e3b2233d2e85cd3730c",
-      "size": 26326
-    },
-    {
       "path": "ui/sounds/gameplay/critical.mp3",
       "sha256": "2e4742e14585772e8f0c2ea0834150df95f0c973f97b540a88370e109b0135e5",
       "size": 50688
@@ -536,11 +486,6 @@
       "path": "ui/sounds/gameplay/hp-drop.mp3",
       "sha256": "c03393ca39176848f29108a94da2a1388e276b175f4460c546cbf699fb8b6758",
       "size": 560273
-    },
-    {
-      "path": "ui/sounds/gameplay/live_pop.mp3",
-      "sha256": "6d0369350e1e0d5c5c1bb5e487df5d10b36d9d2d142b68b3fa9572f7acccb0ec",
-      "size": 5246
     },
     {
       "path": "ui/sounds/gameplay/parry.mp3",
