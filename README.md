@@ -14,6 +14,10 @@ privado `CiberVerso`; aqui ficam:
     `CiberVerso-<versão>.apk` assinado com `digest` sha256 na API
     — é dele que o update in-app do Android baixa (download
     travado no pop-up + prompt de instalação).
+  - Rodar o build 1 **depois** do build 4 na mesma versão
+    remove o APK da release (a poda tira tudo fora do conjunto
+    só-Windows): o canal Android daquela versão some até o
+    build 4 rodar de novo.
   - Linux (`.deb`) e APK de teste **não** vêm para cá: são
     Releases internas do próprio repo fonte.
 - **`config.json` / `manifest.json` / `changelog.json` /
