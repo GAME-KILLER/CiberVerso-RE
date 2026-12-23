@@ -223,9 +223,9 @@
       "size": 51152
     },
     {
-      "path": "ui/menu-icons/banner_live.webp",
-      "sha256": "fde0a3c0ea955fa98b3bca944c99490f32a25139f1898c8675470876813f712a",
-      "size": 268374
+      "path": "ui/menu-icons/banner_multiplayer.webp",
+      "sha256": "c83b3b6e59a23fe7eb29c87c02c40d1f9ecba1cf5d6519c00781bd2f2721923a",
+      "size": 54064
     },
     {
       "path": "ui/menu-icons/banner_status.webp",
