@@ -1,6 +1,28 @@
 {
   "versions": [
     {
+      "version": "1.7.6",
+      "date": "2026-12-22",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Avisos quando o outro jogador sai da sala, desconecta, volta ou não consegue reconectar"
+        },
+        {
+          "type": "new",
+          "text": "Barra do convidado do online redesenhada em painel trapézio com botões horizontais com nome — Config, Qualidade, Passar turno (agora integrado à barra, no centro), Chat e Sair; encerrar o turno não fica mais escondido atrás da barra"
+        },
+        {
+          "type": "fixed",
+          "text": "Cartas e decisões online agora respeitam corretamente o jogador dono/decisor, inclusive mão oculta, alvo, menu aberto e reconexão"
+        },
+        {
+          "type": "fixed",
+          "text": "Corrigidos dado do pré-jogo, superfícies pré-abertas, passiva com menu aberto e comando mudarprefixo"
+        }
+      ]
+    },
+    {
       "version": "1.7.4",
       "date": "2026-12-22",
       "changes": [
