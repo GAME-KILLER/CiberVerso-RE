@@ -14,6 +14,17 @@ A parte do “game” é feita pelo jogador: cartas, personagens, status e regra
 
 </div>
 
+## Download
+
+<div align="center">
+
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-2563eb?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest)
+[![Baixar para Android](https://img.shields.io/badge/Baixar_para-Android-16a34a?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest)
+
+</div>
+
+Os botões levam à versão mais recente. Nela, baixe o instalador `.exe` para Windows ou o `.apk` para Android. Depois de instalado, o próprio jogo avisa e baixa as atualizações novas.
+
 ## Destaques da versão 2.0.0
 
 - **Android completo:** APK oficial assinado, atualização dentro do app, tela cheia imersiva e gestos adaptados.
