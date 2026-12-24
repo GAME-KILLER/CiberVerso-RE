@@ -7,5 +7,103 @@
     "id": "msg-2026-09-22",
     "title": "CiberVerso está perto da versão Final",
     "text": "[big]Status do desenvolvimento[/big]\n\nO jogo está próximo da versão final: a parte visual está quase [hl]90% completa[/hl] e praticamente todos os bugs foram corrigidos.\n\nO restante será verificado, melhorado e concluído nas versões subsequentes. Na versão final, o desenvolvimento será encerrado e o jogo não receberá mais atualizações oficiais por minha parte, [hl]Imperador[/hl].\n\nNesse ponto, o repositório que contém o código completo do jogo — referenciado na aba [hl]Sobre[/hl] — ficará público.\n\n[hr]\n\n[badge-danger]Planos descartados[/badge-danger]\n\n• Multiplayer\n• Versão para Celular\n• Suporte a comandos via Discord\n\n[hr]\n\n[badge]Planos pretendidos[/badge]\n\n• Comandos novos e melhorados para o modo live (status, listar — classes & suportes, info — classe/suporte específico, entre outros)\n• Novo tipo de carta\n• Atualização nos personagens\n• Atualização nas mensagens ao chat\n• Novas opções de retorno no chat, como volta de passiva, QTE, entre outras coisas"
+  },
+  "cyberModels": {
+    "testedAt": "2026-12-24T18:15:00-03:00",
+    "criteria": "NVIDIA NIM grátis (nim_type_preview), texto/chat, contexto >= 262144, mesmo prompt de decisão, resposta válida em até 30s",
+    "models": [
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "contextLength": 262144,
+        "responseMs": 4731,
+        "status": "approved",
+        "selectable": true
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "contextLength": 262144,
+        "responseMs": 7450,
+        "status": "approved",
+        "selectable": true
+      },
+      {
+        "id": "thinkingmachines/inkling-2-mini",
+        "contextLength": 1048576,
+        "responseMs": 8474,
+        "status": "approved",
+        "selectable": true
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "contextLength": 1048576,
+        "responseMs": 12466,
+        "status": "approved",
+        "selectable": true
+      },
+      {
+        "id": "poolside/laguna-xs-2.1",
+        "contextLength": 262144,
+        "responseMs": 30479,
+        "status": "slow",
+        "selectable": false,
+        "note": "respondeu válido, mas estourou o teto de 30s"
+      },
+      {
+        "id": "thinkingmachines/inkling-2-small",
+        "contextLength": 1048576,
+        "responseMs": 65602,
+        "status": "slow",
+        "selectable": false,
+        "note": "respondeu válido, mas estourou o teto de 30s"
+      },
+      {
+        "id": "minimaxai/minimax-m3.1-flash",
+        "contextLength": 262144,
+        "responseMs": 75020,
+        "status": "slow",
+        "selectable": false,
+        "note": "sem resposta dentro do teto de 30s (timeout da medição em 75s)"
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "contextLength": 1048576,
+        "responseMs": 75002,
+        "status": "slow",
+        "selectable": false,
+        "note": "sem resposta dentro do teto de 30s (timeout da medição em 75s)"
+      },
+      {
+        "id": "stepfun-ai/step-5-preview",
+        "contextLength": 1048576,
+        "responseMs": 75001,
+        "status": "slow",
+        "selectable": false,
+        "note": "sem resposta dentro do teto de 30s (timeout da medição em 75s)"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "contextLength": 1048576,
+        "responseMs": 75001,
+        "status": "slow",
+        "selectable": false,
+        "note": "sem resposta dentro do teto de 30s (timeout da medição em 75s)"
+      },
+      {
+        "id": "nvidia/ising-calibration-1.5-31b",
+        "contextLength": 262144,
+        "responseMs": 1747,
+        "status": "unavailable",
+        "selectable": false,
+        "note": "endpoint degradado na medição (HTTP 400)"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "contextLength": 1048576,
+        "responseMs": 1932,
+        "status": "unavailable",
+        "selectable": false,
+        "note": "não chamável na conta na medição (HTTP 404)"
+      }
+    ]
   }
 }
