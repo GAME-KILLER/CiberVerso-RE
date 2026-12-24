@@ -18,12 +18,12 @@ A parte do “game” é feita pelo jogador: cartas, personagens, status e regra
 
 <div align="center">
 
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-2563eb?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest)
-[![Baixar para Android](https://img.shields.io/badge/Baixar_para-Android-16a34a?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-2563eb?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.0.0-rc/CiberVerso-Setup-2.0.0.exe)
+[![Baixar para Android](https://img.shields.io/badge/Baixar_para-Android-16a34a?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.0.0-rc/CiberVerso-2.0.0.apk)
 
 </div>
 
-Os botões levam à versão mais recente. Nela, baixe o instalador `.exe` para Windows ou o `.apk` para Android. Depois de instalado, o próprio jogo avisa e baixa as atualizações novas.
+Os botões baixam direto o instalador `.exe` para Windows ou o `.apk` para Android da versão indicada. Depois de instalado, o próprio jogo avisa e baixa as atualizações novas.
 
 ## Destaques da versão 2.0.0
 
