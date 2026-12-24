@@ -23,7 +23,7 @@ A parte do “game” é feita pelo jogador: cartas, personagens, status e regra
 
 </div>
 
-Os botões baixam direto o instalador `.exe` para Windows ou o `.apk` para Android da versão indicada. Depois de instalado, o próprio jogo avisa e baixa as atualizações novas.
+Os botões acima baixam a versão mais recente para Windows ou Android. Depois de instalado, o jogo recebe as próximas versões pela atualização dentro do app.
 
 ## Destaques da versão 2.0.0
 
