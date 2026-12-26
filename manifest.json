@@ -88,16 +88,6 @@
       "size": 47832
     },
     {
-      "path": "fonts/gameplaya/Gameplaya Italic.otf",
-      "sha256": "cb504173e0faf535d9ecf1698b2f7a2347f103637b4644a620bf261b840b98d9",
-      "size": 16220
-    },
-    {
-      "path": "fonts/gameplaya/Gameplaya Italic.ttf",
-      "sha256": "d7c8ab4ccb725d9c83ff4bff0917fe11385f640445762c47a0780607dbd2287e",
-      "size": 16220
-    },
-    {
       "path": "fonts/gameplaya/Gameplaya.otf",
       "sha256": "405860d2a01bd1b934235ffceba4b89b818ccb1b2bb91faa98cbba8ace2b97d7",
       "size": 15440
