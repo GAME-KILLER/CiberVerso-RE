@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <defs>
-    <!-- Borda saturada só ciano (Jogador 1/host no online), derivada do default.svg -->
+    <!-- Borda só branco/prata (Jogador 1/host no online, token --p1 do jogo), derivada do default.svg -->
     <linearGradient id="cvEdge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00ffd9"/>
-      <stop offset="1" stop-color="#00ffd9"/>
+      <stop offset="0" stop-color="#f4f4f8"/>
+      <stop offset="1" stop-color="#f4f4f8"/>
     </linearGradient>
-    <!-- Vidro com tinta (não cinza): escuro ciano -> escuro roxo -->
+    <!-- Vidro com tinta: escuro neutro -> escuro roxo -->
     <linearGradient id="cvGlass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0c2531"/>
+      <stop offset="0" stop-color="#17171e"/>
       <stop offset="1" stop-color="#1e0f3a"/>
     </linearGradient>
     <filter id="cvGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
