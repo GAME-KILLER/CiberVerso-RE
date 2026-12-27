@@ -1,6 +1,36 @@
 {
   "versions": [
     {
+      "version": "2.1.6",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Botão Atalhos na barra do convidado: fila de botões acima do chat com os atalhos permitidos, resolvidos pela configuração do host"
+        },
+        {
+          "type": "improved",
+          "text": "Vídeo de apresentação não pula mais com clique e entra em fila no online: um por vez, quem escolhe durante o vídeo do outro espera o seu"
+        },
+        {
+          "type": "fixed",
+          "text": "Botão X para fechar o seletor de personagens em todas as versões e Esc fechando sempre a camada de cima (menu não atropela mais o seletor)"
+        },
+        {
+          "type": "improved",
+          "text": "Seletor com fade na troca entre personagens e suportes, centro CIBERVERSO até o final da tela e chão da moeda/dado quase até o final"
+        },
+        {
+          "type": "improved",
+          "text": "Dado do pré-jogo: segurar por mais de 4 segundos acelera o giro até 10x e a física ficou mais leve"
+        },
+        {
+          "type": "fixed",
+          "text": "Chat do convidado cabendo no celular com o botão Enviar sempre acessível e botão ocultar redondo"
+        }
+      ]
+    },
+    {
       "version": "2.1.5",
       "date": "2026-12-27",
       "changes": [
