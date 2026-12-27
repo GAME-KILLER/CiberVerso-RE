@@ -1,6 +1,40 @@
 {
   "versions": [
     {
+      "version": "2.1.2",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Corrigido o download da atualização no Android, que falhava antes de baixar"
+        },
+        {
+          "type": "fixed",
+          "text": "A atualização agora baixa na barra de carregamento, igual aos assets, e abre o instalador direto ao terminar — sem pop-up"
+        },
+        {
+          "type": "fixed",
+          "text": "Se o download da atualização falhar, ele retoma de onde parou nas próximas tentativas e a tela de falha oferece o download manual"
+        },
+        {
+          "type": "new",
+          "text": "O vídeo em loop fica só na tela de carregamento; no menu principal e nas configurações o fundo agora é uma imagem estática"
+        },
+        {
+          "type": "new",
+          "text": "O banner de creators ganhou 4 versões e alterna a cada abertura do app"
+        },
+        {
+          "type": "new",
+          "text": "Moeda 3D nova no pré-jogo: cara e coroa com as artes novas, fluxo de luz nas linhas roxas e sombra trabalhada"
+        },
+        {
+          "type": "new",
+          "text": "Dado 3D novo no pré-jogo: grafite e prata, o 1 é uma bolinha branca com estrela roxa, pips piscando independentes por face e chão alinhado ao palco"
+        }
+      ]
+    },
+    {
       "version": "2.1.1",
       "date": "2026-12-27",
       "changes": [
