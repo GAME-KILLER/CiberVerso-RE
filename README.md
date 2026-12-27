@@ -18,8 +18,8 @@ A parte do “game” é feita pelo jogador: cartas, personagens, status e regra
 
 <div align="center">
 
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-2563eb?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.1.5-rc/CiberVerso-Setup-2.1.5.exe)
-[![Baixar para Android](https://img.shields.io/badge/Baixar_para-Android-16a34a?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.1.5-rc/CiberVerso-2.1.5.apk)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-2563eb?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.1.6-rc/CiberVerso-Setup-2.1.6.exe)
+[![Baixar para Android](https://img.shields.io/badge/Baixar_para-Android-16a34a?style=for-the-badge)](https://github.com/GAME-KILLER/CiberVerso-RE/releases/download/v2.1.6-rc/CiberVerso-2.1.6.apk)
 
 </div>
 
