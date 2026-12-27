@@ -1,6 +1,48 @@
 {
   "versions": [
     {
+      "version": "2.1.1",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Seletor de jogo novo: artes gigantes por jogador, centro com Orbitron e minigames, filas por jogador rolando para baixo por linha, troca tocando no painel ou no hexágono pulsante, nome do suporte na cor do jogador, arte inteira no PC e no topo no celular, vídeo de apresentação uma vez com som só na vertical"
+        },
+        {
+          "type": "new",
+          "text": "Pré-jogo sem tempo limite, com som novo para o dado"
+        },
+        {
+          "type": "new",
+          "text": "Assets organizados e otimizados automaticamente, com esquema único de endereçamento"
+        },
+        {
+          "type": "new",
+          "text": "Troca de jogo com pop-up de confirmação e reinício do app"
+        },
+        {
+          "type": "new",
+          "text": "Online: áudio do jogo na transmissão do host, o convidado ouve junto com a imagem"
+        },
+        {
+          "type": "improved",
+          "text": "Identidade e fontes: Jogador 1 branco/prata, Saira no HP e no loading, Inter nas descrições, Orbitron no centro do seletor"
+        },
+        {
+          "type": "improved",
+          "text": "Painéis de troca e edição redesenhados e loading mais detalhado"
+        },
+        {
+          "type": "improved",
+          "text": "Android sem permissão ampla de armazenamento"
+        },
+        {
+          "type": "fixed",
+          "text": "Destaque das filas do seletor e HP que ficava preto"
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "date": "2026-12-23",
       "changes": [
