@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "2.1.4",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Corrigido o vídeo de apresentação que não tocava e a otimização que rodava de novo ao reiniciar depois de salvar o vídeo"
+        },
+        {
+          "type": "new",
+          "text": "O vídeo de apresentação agora é horizontal e toca em tela inteira, esticado — clique para pular"
+        }
+      ]
+    },
+    {
       "version": "2.1.3",
       "date": "2026-12-27",
       "changes": [
