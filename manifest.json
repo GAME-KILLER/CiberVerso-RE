@@ -1,6 +1,6 @@
 {
   "version": "2.1.1",
-  "generatedAt": "2026-12-27T12:00:36.121Z",
+  "generatedAt": "2026-12-27T12:40:34.308Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -98,14 +98,14 @@
       "size": 15440
     },
     {
-      "path": "ui/3D/coin/frente_coin_naja.png",
-      "sha256": "8b9b7dd2ea37bd77eaeeb9710ee3c7ec95e0999a01ae111ec3623f82c6f3a3c4",
-      "size": 806743
+      "path": "ui/3D/coin/frente_coin_cara.webp",
+      "sha256": "a217e9631c5235f927f76bcb32d37cd1fa4792baffe87393afaf05bfd4851aef",
+      "size": 398828
     },
     {
-      "path": "ui/3D/coin/verso_coin_ciber.png",
-      "sha256": "7ba32de6a964c2ca0f535108df1fb53de24b6a68f31067306ebb9616aa81adaf",
-      "size": 786499
+      "path": "ui/3D/coin/verso_coin_coroa.webp",
+      "sha256": "4043af9c16d77926e5d0ab0aeffb0c99a1ac62886e1b40b08961455bc1029dde",
+      "size": 339242
     },
     {
       "path": "ui/changelog/icon-fixed.svg",
