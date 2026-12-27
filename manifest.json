@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "generatedAt": "2026-12-23T22:14:26.962Z",
+  "version": "2.1.1",
+  "generatedAt": "2026-12-27T04:14:05.800Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -169,18 +169,18 @@
     },
     {
       "path": "ui/cursors/default.svg",
-      "sha256": "be408e5469b0a5089bb4e139cbe217c6e14d9023c55b61eea3ab92eebae8bd66",
+      "sha256": "70761d820c515ac7d118e10bb9b109ab5a31336c109ff45411fe99af670865b8",
       "size": 1513
     },
     {
       "path": "ui/cursors/player1.svg",
-      "sha256": "cc677938137d05c3a323622d730bfc67b460efa3aad916bb8c2c3c38a9d53427",
-      "size": 1527
+      "sha256": "c504ecc8fab4043e0bf5352f88958a27c667ed4678bfc389f77e2616b4d9c72a",
+      "size": 1533
     },
     {
       "path": "ui/cursors/player2.svg",
-      "sha256": "afc3075ec7e79548d8ffffa7c5a9085e6ece3d2ace5a3dc374253e01e2a4a53d",
-      "size": 1531
+      "sha256": "c53e09f0039eb8a961ba197d635901d626e98459f6a84c66579b36d294c5f814",
+      "size": 1519
     },
     {
       "path": "ui/loading-screen/loading-bg.webm",
