@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "version": "2.1.5",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Modo livre no online: o host escolhe Padrão ou Livre ao criar a sala — no livre não há restrições além do turno (HP, atalhos, cartas e alvo livres para os dois), sem registro de confrontos"
+        },
+        {
+          "type": "new",
+          "text": "Barra do convidado nova: canto inferior direito translúcido, botão de passiva, ocultar botões, sair com confirmação e chat no meio dos botões, menor e sem histórico"
+        },
+        {
+          "type": "improved",
+          "text": "No fim da partida a pergunta agora é se a partida acabou: Sim registra a vitória e Não continua o jogo sem registrar"
+        },
+        {
+          "type": "improved",
+          "text": "Troca de deck agora é possível nos dois modos online, só para o jogador do turno; decisão pendente não tem mais tempo limite"
+        },
+        {
+          "type": "fixed",
+          "text": "Corrigida a voz do online: o convidado ouvia o áudio do jogo no lugar da voz do host"
+        }
+      ]
+    },
+    {
       "version": "2.1.4",
       "date": "2026-12-27",
       "changes": [
