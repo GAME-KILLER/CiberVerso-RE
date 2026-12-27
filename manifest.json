@@ -1,6 +1,6 @@
 {
   "version": "2.1.1",
-  "generatedAt": "2026-12-27T04:14:05.800Z",
+  "generatedAt": "2026-12-27T12:00:36.121Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -163,9 +163,24 @@
       "size": 25788
     },
     {
-      "path": "ui/creators/creators_banner.webp",
-      "sha256": "744324c0b471d76dfd195fa252d094969495406500d9bb385fb4c25bd358da89",
-      "size": 1529960
+      "path": "ui/creators/creators_banner_1.webp",
+      "sha256": "b02639eabe365ca163ac33a224fb8d27e232d04545c730fe7da6aaf6c6df75c1",
+      "size": 385112
+    },
+    {
+      "path": "ui/creators/creators_banner_2.webp",
+      "sha256": "2bd03b024543e85a53d9199ad23dc3c4f9b963b6cb4e5e146b6403ff1f65c522",
+      "size": 278910
+    },
+    {
+      "path": "ui/creators/creators_banner_3.webp",
+      "sha256": "41470b413e7b50f351c56e296a8f16bc91e5447c406267e4ff7981358aa24243",
+      "size": 422352
+    },
+    {
+      "path": "ui/creators/creators_banner_4.webp",
+      "sha256": "175e64ed6f3740d10a2dad3e5a651b4ef43b9af273acd3d28518c84e51771a07",
+      "size": 167652
     },
     {
       "path": "ui/creators/imperador.webp",
