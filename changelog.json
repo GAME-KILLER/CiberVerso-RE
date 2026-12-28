@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "2.1.7",
+      "date": "2026-12-27",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Atalhos do host no online voltaram a responder: sala criada pelo menu não registrava os atalhos, então o Y e os demais não funcionavam no modo livre (nem o botão de atalho do convidado)"
+        },
+        {
+          "type": "improved",
+          "text": "Selo Modo livre agora fica ao lado do título Multiplayer no chat central, sem cobrir o contador de turno"
+        }
+      ]
+    },
+    {
       "version": "2.1.6",
       "date": "2026-12-27",
       "changes": [
