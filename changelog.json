@@ -1,6 +1,44 @@
 {
   "versions": [
     {
+      "version": "2.1.8",
+      "date": "2026-12-28",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Novo salvamento em arquivos: seus dados ficam organizados em `saves/`, com backup automático, Reparar jogo e Explorar arquivos na aba Armazenamento"
+        },
+        {
+          "type": "improved",
+          "text": "Login do online fica guardado no aparelho: digite a senha uma vez e nas próximas aberturas conecta direto"
+        },
+        {
+          "type": "new",
+          "text": "Aviso quando o servidor estiver em manutenção, no loading e ao tentar ativar o online"
+        },
+        {
+          "type": "new",
+          "text": "Aviso claro se a conta for suspensa ou banida do online, com motivo e prazo quando houver"
+        },
+        {
+          "type": "improved",
+          "text": "Textos dos menus de aviso sempre centralizados"
+        },
+        {
+          "type": "removed",
+          "text": "Backup de todos os jogos saiu: continua a config de um jogo e os arquivos em `saves/`"
+        },
+        {
+          "type": "improved",
+          "text": "Exportar jogo no Android agora salva direto onde você escolher, com progresso real até o fim"
+        },
+        {
+          "type": "fixed",
+          "text": "Imagens padrão que às vezes não carregavam no Android agora tentam de novo e aparecem"
+        }
+      ]
+    },
+    {
       "version": "2.1.7",
       "date": "2026-12-27",
       "changes": [
