@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "2.1.11",
+      "date": "2026-12-30",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "O número da carta agora usa dígitos desenhados no estilo do CiberVerso, em prata e roxo com circuitos"
+        },
+        {
+          "type": "improved",
+          "text": "Verso padrão da carta renovado no visual atual, limpo para o número aparecer no centro"
+        }
+      ]
+    },
+    {
       "version": "2.1.10",
       "date": "2026-12-30",
       "changes": [
