@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CiberVerso — Um motor para criar e jogar jogos de cartas</title>
+<meta name="description" content="CiberVerso é um motor para criar e jogar jogos de cartas: cartas, personagens, status e regras são criados por quem joga. Online com amigos, no Windows e no Android.">
+<meta property="og:title" content="CiberVerso">
+<meta property="og:description" content="Um motor para criar e jogar jogos de cartas. A parte do game é feita por você.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.webp">
+<meta name="theme-color" content="#07060d">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/orbitron-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/logo.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<header class="nav" id="topo">
+  <a class="brand" href="#topo" aria-label="CiberVerso">
+    <img src="assets/favicon.png" alt="" width="34" height="34">
+    <span>CIBER<em>VERSO</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#motor" data-i18n="nav.motor">O motor</a>
+    <a href="#online" data-i18n="nav.online">Online</a>
+    <a href="#recursos" data-i18n="nav.recursos">Recursos</a>
+    <a href="#criadores" data-i18n="nav.criadores">Criadores</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="lang" id="langToggle" type="button" aria-label="Switch language / Trocar idioma">EN</button>
+    <a class="btn btn-nav magnetic" href="#baixar" data-i18n="nav.baixar">Baixar</a>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Motor de jogos de cartas · Windows + Android</p>
+      <h1 class="reveal"><span data-i18n="hero.titulo1">O jogo é seu.</span><br><span class="grad" data-i18n="hero.titulo2">O motor é nosso.</span></h1>
+      <p class="hero-sub reveal" data-i18n="hero.sub">CiberVerso é um motor para criar e jogar jogos de cartas. Cartas, personagens, status e regras nascem da sua imaginação — o CiberVerso cuida do tabuleiro, do online e de todo o resto.</p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary magnetic" data-dl="android" href="https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 3.6c.3-.3.8-.3 1.1 0l1 1a11.6 11.6 0 0 1 5.4 0l1-1c.3-.3.8-.3 1.1 0 .3.3.3.8 0 1.1l-.9.9A11.5 11.5 0 0 1 18 9.5H6c.3-1.4 1-2.7 1.9-3.7l-.9-.9a.8.8 0 0 1 .2-1.3ZM4 11h16v7.5a2.5 2.5 0 0 1-2.5 2.5h-.7v-3.2a1.3 1.3 0 0 0-2.6 0V21H9.8v-3.2a1.3 1.3 0 0 0-2.6 0V21h-.7A2.5 2.5 0 0 1 4 18.5V11Zm5.2-4.2a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm5.6 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+          <span class="btn-text"><small data-i18n="dl.android.pequeno">Baixar para</small><strong>Android</strong></span>
+          <span class="btn-meta" data-dl-meta="android"></span>
+        </a>
+        <a class="btn btn-ghost magnetic" data-dl="windows" href="https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.6 4.5v7H3v-5.9Zm0 7.1h7.6v7L3 18.6v-5.9Zm9.2 7.2v-7.2H21v8.3l-8.8-1.1ZM21 3.2v8.3h-8.8V4.4L21 3.2Z"/></svg>
+          <span class="btn-text"><small data-i18n="dl.windows.pequeno">Baixar para</small><strong>Windows</strong></span>
+          <span class="btn-meta" data-dl-meta="windows"></span>
+        </a>
+      </div>
+      <p class="hero-note reveal"><span class="dot" aria-hidden="true"></span><span data-dl-version data-i18n="hero.versao">Sempre a versão mais recente, direto do GitHub</span><span data-i18n="hero.nota"> · atualiza dentro do app</span></p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-ring"></div>
+      <img class="hero-logo" src="assets/logo.webp" alt="" width="900" height="900" fetchpriority="high">
+      <div class="hero-card hero-card-a"><img src="assets/carta-verso.webp" alt="" width="640" height="953"></div>
+      <div class="hero-card hero-card-b"><img src="assets/carta-verso.webp" alt="" width="640" height="953"></div>
+      <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span>
+    </div>
+    <a class="scroll-hint" href="#motor" aria-label="Rolar para baixo"><span></span></a>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span data-i18n="marquee">CRIE SUAS CARTAS ✦ MONTE SEU JOGO ✦ JOGUE ONLINE ✦ MODO LIVRE ✦ WINDOWS + ANDROID ✦&nbsp;</span>
+      <span data-i18n="marquee">CRIE SUAS CARTAS ✦ MONTE SEU JOGO ✦ JOGUE ONLINE ✦ MODO LIVRE ✦ WINDOWS + ANDROID ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ O MOTOR ============ -->
+  <section class="section" id="motor">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="motor.eyebrow">O motor</p>
+      <h2 data-i18n="motor.titulo">Nenhum jogo pronto. Todos os jogos possíveis.</h2>
+      <p class="section-sub" data-i18n="motor.sub">O CiberVerso não vem com um card game fechado: ele é a mesa, as ferramentas e o palco. Quem inventa o jogo é você.</p>
+    </div>
+    <div class="motor-layout">
+      <div class="motor-cards">
+        <article class="feature tilt reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M12 8l1.2 2.6L16 11l-2.8.4L12 14l-1.2-2.6L8 11l2.8-.4z" fill="currentColor" stroke="none"/></svg></div>
+          <h3 data-i18n="motor.cartas.t">Suas cartas, suas artes</h3>
+          <p data-i18n="motor.cartas.p">Crie cartas com imagem, vídeo, passivas e efeitos. No duelo, elas abrem em tela cheia para todo mundo ver.</p>
+        </article>
+        <article class="feature tilt reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"/></svg></div>
+          <h3 data-i18n="motor.personagens.t">Personagens e status</h3>
+          <p data-i18n="motor.personagens.p">Monte personagens, classes e status do seu jeito, com HP, atalhos e comandos próprios para cada criação.</p>
+        </article>
+        <article class="feature tilt reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 4v13M6 20h12M12 7H6m6 0h6M6 7l-2.4 5a3.4 3.4 0 0 0 4.8 0L6 7Zm12 0-2.4 5a3.4 3.4 0 0 0 4.8 0L18 7Z"/></svg></div>
+          <h3 data-i18n="motor.regras.t">Regras de quem joga</h3>
+          <p data-i18n="motor.regras.p">Turnos, decks, moeda e dado 3D: o motor entrega as peças, a regra da partida é combinada entre os jogadores.</p>
+        </article>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <div class="fan-card fc1"><img src="assets/carta-verso.webp" alt="" loading="lazy"></div>
+        <div class="fan-card fc2"><img src="assets/carta-verso.webp" alt="" loading="lazy"></div>
+        <div class="fan-card fc3"><img src="assets/carta-verso.webp" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ONLINE ============ -->
+  <section class="section section-online" id="online">
+    <div class="online-bg" aria-hidden="true"><img src="assets/fundo-duelo.webp" alt="" loading="lazy"></div>
+    <div class="online-layout">
+      <div class="online-copy reveal">
+        <p class="eyebrow" data-i18n="online.eyebrow">Ciberverso Network</p>
+        <h2 data-i18n="online.titulo">Duelo online, como se estivesse na mesma mesa.</h2>
+        <p class="section-sub" data-i18n="online.sub">Crie uma sala, passe o código de 6 dígitos e jogue. O convidado vê e interage com a partida do host em tempo real — com chat, voz e o mouse dele visível na sua tela.</p>
+        <ul class="check-list">
+          <li data-i18n="online.i1">Transmissão do host em alta qualidade, com o áudio do jogo</li>
+          <li data-i18n="online.i2">Modo livre: os dois interagem fora do turno, sem espera</li>
+          <li data-i18n="online.i3">Chat e voz durante a partida</li>
+          <li data-i18n="online.i4">Host no PC, convidado no celular — ou o contrário</li>
+        </ul>
+      </div>
+      <div class="room reveal" aria-hidden="true">
+        <div class="room-bar"><span class="room-dot"></span><span class="room-dot"></span><span class="room-dot"></span><strong data-i18n="online.sala">Sala de duelo</strong><span class="room-live" data-i18n="online.aovivo">AO VIVO</span></div>
+        <div class="room-body">
+          <div class="room-player"><span class="avatar av-host">H</span><div><strong>Host</strong><small data-i18n="online.hostsub">transmitindo a partida</small></div><span class="hp">HP 8000</span></div>
+          <div class="room-vs">VS</div>
+          <div class="room-player"><span class="avatar av-guest">C</span><div><strong data-i18n="online.convidado">Convidado</strong><small data-i18n="online.convidadosub">interagindo ao vivo</small></div><span class="hp">HP 6500</span></div>
+          <div class="room-code"><small data-i18n="online.codigo">Código da sala</small><strong>4 8 2 9 1 7</strong></div>
+        </div>
+        <span class="guest-cursor">➤</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECURSOS ============ -->
+  <section class="section" id="recursos">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="rec.eyebrow">Recursos</p>
+      <h2 data-i18n="rec.titulo">Feito para jogar. Pensado para criar.</h2>
+    </div>
+    <div class="bento">
+      <article class="bento-card b-wide tilt reveal">
+        <h3 data-i18n="rec.moeda.t">Moeda e dado 3D</h3>
+        <p data-i18n="rec.moeda.p">Cara ou coroa e rolagem de dado com física, direto na mesa. Toque na moeda para testar.</p>
+        <button class="coin" id="coin" type="button" aria-label="Jogar a moeda"><span class="coin-face coin-front">✦</span><span class="coin-face coin-back">C</span></button>
+        <p class="coin-result" id="coinResult" aria-live="polite"></p>
+      </article>
+      <article class="bento-card tilt reveal">
+        <h3 data-i18n="rec.salvar.t">Seu jogo, seus arquivos</h3>
+        <p data-i18n="rec.salvar.p">Salvamento organizado com backup automático, Reparar jogo e Explorar arquivos quando você precisar.</p>
+      </article>
+      <article class="bento-card tilt reveal">
+        <h3 data-i18n="rec.exportar.t">Leve seu jogo com você</h3>
+        <p data-i18n="rec.exportar.p">Exporte e importe jogos entre o PC e o celular, com progresso real até o fim.</p>
+      </article>
+      <article class="bento-card tilt reveal">
+        <h3 data-i18n="rec.atualiza.t">Atualiza dentro do app</h3>
+        <p data-i18n="rec.atualiza.p">Versão nova chega pelo próprio CiberVerso, sem caçar instalador por aí.</p>
+      </article>
+      <article class="bento-card b-span3 tilt reveal">
+        <h3 data-i18n="rec.apresentacao.t">Apresentação de respeito</h3>
+        <p data-i18n="rec.apresentacao.p">Vídeo de apresentação, banners de criadores em rodízio, cartas em tela cheia e atalhos para tudo — cada jogo entra em cena como merece.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CRIADORES ============ -->
+  <section class="section section-creators" id="criadores">
+    <div class="creators-banner reveal">
+      <img src="assets/criadores.webp" alt="Bozinho e Imperador, criadores do CiberVerso" loading="lazy">
+      <div class="creators-overlay">
+        <p class="eyebrow" data-i18n="criadores.eyebrow">Criadores</p>
+        <h2 data-i18n="criadores.titulo">Feito por quem joga.</h2>
+        <p data-i18n="criadores.p">O CiberVerso nasce das mesas e das lives de Bozinho e Imperador — e cresce com cada jogo que a comunidade cria dentro dele.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BAIXAR ============ -->
+  <section class="section section-download" id="baixar">
+    <div class="download-card reveal">
+      <img class="download-logo" src="assets/logo.webp" alt="" loading="lazy">
+      <h2 data-i18n="baixar.titulo">Entre no CiberVerso.</h2>
+      <p class="section-sub" data-i18n="baixar.sub">Baixe a versão mais recente para o seu aparelho e comece a criar o seu jogo.</p>
+      <div class="hero-cta center">
+        <a class="btn btn-primary magnetic" data-dl="android" href="https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 3.6c.3-.3.8-.3 1.1 0l1 1a11.6 11.6 0 0 1 5.4 0l1-1c.3-.3.8-.3 1.1 0 .3.3.3.8 0 1.1l-.9.9A11.5 11.5 0 0 1 18 9.5H6c.3-1.4 1-2.7 1.9-3.7l-.9-.9a.8.8 0 0 1 .2-1.3ZM4 11h16v7.5a2.5 2.5 0 0 1-2.5 2.5h-.7v-3.2a1.3 1.3 0 0 0-2.6 0V21H9.8v-3.2a1.3 1.3 0 0 0-2.6 0V21h-.7A2.5 2.5 0 0 1 4 18.5V11Zm5.2-4.2a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm5.6 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+          <span class="btn-text"><small data-i18n="dl.android.pequeno">Baixar para</small><strong>Android</strong></span>
+          <span class="btn-meta" data-dl-meta="android"></span>
+        </a>
+        <a class="btn btn-ghost magnetic" data-dl="windows" href="https://github.com/GAME-KILLER/CiberVerso-RE/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.6 4.5v7H3v-5.9Zm0 7.1h7.6v7L3 18.6v-5.9Zm9.2 7.2v-7.2H21v8.3l-8.8-1.1ZM21 3.2v8.3h-8.8V4.4L21 3.2Z"/></svg>
+          <span class="btn-text"><small data-i18n="dl.windows.pequeno">Baixar para</small><strong>Windows</strong></span>
+          <span class="btn-meta" data-dl-meta="windows"></span>
+        </a>
+      </div>
+      <p class="hero-note center"><span class="dot" aria-hidden="true"></span><span data-dl-version data-i18n="hero.versao">Sempre a versão mais recente, direto do GitHub</span></p>
+      <a class="releases-link" href="https://github.com/GAME-KILLER/CiberVerso-RE/releases" data-i18n="baixar.historico">Ver histórico de versões →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="brand small"><img src="assets/favicon.png" alt="" width="24" height="24"><span>CIBER<em>VERSO</em></span></span>
+  <p data-i18n="rodape">Um motor para criar e jogar jogos de cartas.</p>
+  <nav>
+    <a href="https://github.com/GAME-KILLER/CiberVerso-RE/releases" data-i18n="rodape.versoes">Versões</a>
+    <a href="https://github.com/GAME-KILLER/CiberVerso-RE" data-i18n="rodape.github">GitHub</a>
+    <a href="#baixar" data-i18n="nav.baixar">Baixar</a>
+  </nav>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
