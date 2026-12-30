@@ -1,6 +1,6 @@
 {
   "version": "2.1.11",
-  "generatedAt": "2026-12-30T20:27:32.103Z",
+  "generatedAt": "2026-12-30T21:26:52.477Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -131,11 +131,6 @@
       "path": "ui/changelog/icon-removed.svg",
       "sha256": "0558d7d95d3e5dcfbb1eb2d9f5383ca73c86339d9f49c07d6862e499c09e939f",
       "size": 294
-    },
-    {
-      "path": "ui/ciberverso/background.webp",
-      "sha256": "7f5ab177cc3f86980223286725f92e8261edcc91a137dd296f4dfb083ed4e06b",
-      "size": 135570
     },
     {
       "path": "ui/ciberverso/card-verso.webp",
