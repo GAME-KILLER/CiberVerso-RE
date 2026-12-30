@@ -21,7 +21,7 @@ async function loadLatestRelease() {
     if (!res.ok) return;
     const rel = await res.json();
     const assets = rel.assets || [];
-    const apk = assets.find((a) => /\.apk$/i.test(a.name));
+    const apk = assets.find((a) => /^CiberVerso-[\d.]+\.apk$/i.test(a.name)) || assets.find((a) => /\.apk$/i.test(a.name) && !/dev/i.test(a.name));
     const exe = assets.find((a) => /setup.*\.exe$/i.test(a.name)) || assets.find((a) => /\.exe$/i.test(a.name));
     releaseInfo = {
       version: (rel.tag_name || "").replace(/-rc$/i, ""),
@@ -72,7 +72,7 @@ const EN = {
   "online.eyebrow": "Ciberverso Network",
   "online.titulo": "Online duels, like sitting at the same table.",
   "online.sub": "Create a room, share the 6-digit code and play. Your guest sees and interacts with the host's match in real time — with chat, voice and their cursor visible on your screen.",
-  "online.i1": "Host streaming in high quality, with the game's audio",
+  "online.i1": "Host streaming at 1080p/60 fps, with the game's audio",
   "online.i2": "Free mode: both players interact off-turn, no waiting",
   "online.i3": "Chat and voice during the match",
   "online.i4": "Host on PC, guest on phone — or the other way around",
@@ -109,6 +109,8 @@ function setLang(lang) {
     el.textContent = lang === "en" ? (EN[key] ?? PT[key]) : PT[key];
   });
   $("#langToggle").textContent = lang === "en" ? "PT" : "EN";
+  $("#coin").setAttribute("aria-label", lang === "en" ? "Flip the coin" : "Jogar a moeda");
+  $(".scroll-hint")?.setAttribute("aria-label", lang === "en" ? "Scroll down" : "Rolar para baixo");
   try { localStorage.setItem("ciberverso-site-lang", lang); } catch {}
   applyRelease();
 }
