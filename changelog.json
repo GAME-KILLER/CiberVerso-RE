@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "2.1.10",
+      "date": "2026-12-30",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Modo livre online sem espera de turno: os dois jogadores podem interagir com cartas, passivas, atalhos e o tabuleiro em qualquer vez — passar o turno continua sendo de quem está na vez"
+        },
+        {
+          "type": "improved",
+          "text": "Passar o mouse sobre a classe, a carta segurada ou um status mostra a descrição também para o convidado, em qualquer turno"
+        },
+        {
+          "type": "improved",
+          "text": "O mouse do convidado aparece na tela do host durante a partida online"
+        }
+      ]
+    },
+    {
       "version": "2.1.9",
       "date": "2026-12-28",
       "changes": [
