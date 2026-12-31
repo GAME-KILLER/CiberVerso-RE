@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "2.1.12",
+      "date": "2026-12-31",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Fundo animado novo no jogo base, com fluxo de luz roxa nas linhas do brasão"
+        },
+        {
+          "type": "improved",
+          "text": "Moeda e dado voltam suavemente à pose de apresentação depois do resultado"
+        },
+        {
+          "type": "new",
+          "text": "Link do site oficial na aba Sobre"
+        }
+      ]
+    },
+    {
       "version": "2.1.11",
       "date": "2026-12-30",
       "changes": [
