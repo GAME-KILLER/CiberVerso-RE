@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "2.1.13",
+      "date": "2027-01-01",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Aba Sobre redesenhada como cartão de visita: criadores lado a lado com links, as quatro I.As das ferramentas com logos clicáveis e banner largo do site oficial"
+        },
+        {
+          "type": "improved",
+          "text": "Repositório de volta nas informações do app, com ícone do GitHub"
+        }
+      ]
+    },
+    {
       "version": "2.1.12",
       "date": "2026-12-31",
       "changes": [

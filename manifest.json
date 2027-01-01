@@ -1,6 +1,6 @@
 {
-  "version": "2.1.12",
-  "generatedAt": "2026-12-31T11:00:06.980Z",
+  "version": "2.1.13",
+  "generatedAt": "2027-01-01T11:46:21.085Z",
   "files": [
     {
       "path": "fonts/Bring Race.otf",
@@ -253,6 +253,11 @@
       "size": 54064
     },
     {
+      "path": "ui/menu-icons/banner_site.webp",
+      "sha256": "bb518c94901986dc426c2386f2c55b3b67374d3e6fb2d394e6dd292db9c14519",
+      "size": 54102
+    },
+    {
       "path": "ui/menu-icons/banner_status.webp",
       "sha256": "eb960244ad6145e3ccae4b9af3606fa30ab62f764cf1ef5166b3844cb805c567",
       "size": 45276
@@ -263,9 +268,19 @@
       "size": 25322
     },
     {
+      "path": "ui/menu-icons/freebuff_logo_texto.webp",
+      "sha256": "030a601c28cc5b5bcb58be36461462ed605d1681abc07a51db95d81853535ac5",
+      "size": 10050
+    },
+    {
       "path": "ui/menu-icons/github-badge.svg",
       "sha256": "11bf32cad0ff0cd4050394715a4dcb991cab9e8a50586fb64b19e10fa04bccb8",
       "size": 1131
+    },
+    {
+      "path": "ui/menu-icons/github_logo.svg",
+      "sha256": "7d733f611fe7b10ee3845f8788cab0cd44a244d921b6b411fb59acb02e5fe30e",
+      "size": 817
     },
     {
       "path": "ui/menu-icons/google_gemini_logo.webp",
@@ -411,6 +426,11 @@
       "path": "ui/menu-icons/icon_youtube.svg",
       "sha256": "27275554ebac1457cfd50c8cab73b0138c5c2d6a201647b60eea8decc0f84a09",
       "size": 524
+    },
+    {
+      "path": "ui/menu-icons/muse_logo_texto.webp",
+      "sha256": "f985f28fcf6f371eb01613e15e7c5fa33e9119da754bf638d20c24830f9c4209",
+      "size": 80146
     },
     {
       "path": "ui/menu-icons/notif-edit.svg",
